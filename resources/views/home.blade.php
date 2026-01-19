@@ -8,8 +8,13 @@
 </head>
 <body>
 
-    @livewire('counter')
+    <h3>Pagina de Laravel</h3>
 
+    <livewire:counter />
+
+    {{-- Ou  --}}
+
+    @livewire('counter')
 
 </body>
 </html>
