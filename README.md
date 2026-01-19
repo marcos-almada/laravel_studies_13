@@ -18,7 +18,7 @@ O foco deste módulo foi introduzir o **Laravel Livewire**, uma ferramenta "Full
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **PHP 8.x**
+- **PHP 8.4**
 - **Laravel 11**
 - **Laravel Livewire 4.0** (Framework de reatividade)
 - **Blade**
