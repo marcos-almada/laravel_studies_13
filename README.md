@@ -20,6 +20,6 @@ O foco deste módulo foi introduzir o **Laravel Livewire**, uma ferramenta "Full
 
 - **PHP 8.x**
 - **Laravel 11**
-- **Laravel Livewire 3.x** (Framework de reatividade)
+- **Laravel Livewire 4.0** (Framework de reatividade)
 - **Blade**
 - **Alpine.js** (Injetado automaticamente pelo Livewire para interações leves)
