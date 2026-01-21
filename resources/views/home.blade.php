@@ -4,6 +4,7 @@
     </div>
 
     <hr>
+    {{-- <hr>
 
     @livewire('counter')
 
@@ -14,6 +15,12 @@
     @endphp
 
     @livewire('inline-component', ['value' => 'Valor passado via parâmetro', 'php_value' => $php_value])
+
+    <br><br><hr>
+
+    @livewire('teste-livewire') --}}
+
+    @livewire('properties-component', ['value3' => 'Propriedade com valor definido via parâmetro no mount', 'value4' => $value4])
 
 
 </x-layouts.main-layout>

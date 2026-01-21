@@ -10,6 +10,11 @@ class MainController extends Controller
     //
     public function index()
     {
-        return View('home');
+
+        $data = [
+            'value4' => 'Valor da variavel passada pelo controlador',
+        ];
+
+        return View('home', $data);
     }
 }
