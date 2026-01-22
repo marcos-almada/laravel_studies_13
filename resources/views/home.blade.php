@@ -20,7 +20,7 @@
 
     @livewire('teste-livewire') --}}
 
-    @livewire('properties-component', ['value3' => 'Propriedade com valor definido via parâmetro no mount', 'value4' => $value4])
-
+            {{-- @livewire('properties-component', ['value3' => 'Propriedade com valor definido via parâmetro no mount', 'value4' => $value4]) --}}
+    @livewire('form-component')
 
 </x-layouts.main-layout>

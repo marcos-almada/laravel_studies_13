@@ -12,7 +12,7 @@
     @foreach ($clientes as $cliente)
         @livewire('cliente-component', ['cliente' => $cliente] , key($cliente['id']))
 
-        //outra forma
+        {{-- //outra forma --}}
         {{-- <livewire:cliente-component :cliente="$cliente" :key="$cliente['id']"/> --}}
 
     @endforeach
