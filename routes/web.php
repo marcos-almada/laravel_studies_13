@@ -10,4 +10,6 @@ Route::get('/clientes', [MainController::class, 'Showclients']);
 
 Route::get('/full-page-component', FullPageComponent::class);
 
+Route::get('/full-page/{number1}/{number2}', FullPageComponent::class);
+
 // Route::get('/counter', Counter::class);
